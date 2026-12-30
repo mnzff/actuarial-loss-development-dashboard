@@ -12,6 +12,23 @@ reserving techniques can be combined with
 interactive data visualisation to make claims
 development easier to analyse and interpret.
 
+## Dashboard Preview
+
+### Loss Development Triangle
+
+Colour-coded development triangle displaying observed
+and projected claims, development factors and
+estimated ultimate losses.
+
+![Dashboard Overview](dashboard_preview.png)
+
+### Origin-Year Development Analysis
+
+Individual development curves illustrating historical
+and projected cumulative claims for each origin year.
+
+![Development Curve](development_curve.png)
+
 ## Features
 
 - Upload cumulative loss development triangles
